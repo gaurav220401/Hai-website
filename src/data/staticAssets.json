@@ -1,0 +1,84 @@
+{
+  "logo": "/assets/img/logo.png",
+  "backgrounds": {
+    "homeBg": "/assets/img/bg/home-bg.jpg",
+    "sectionTop": "/assets/img/bg/section-top.png",
+    "videoBg": "/assets/img/bg/video-bg.jpg",
+    "skillBg": "/assets/img/bg/skill-bg.jpg",
+    "pricingBg": "/assets/img/bg/pricing-bg.jpg",
+    "footer": "/assets/img/bg/footer.png",
+    "casestudyBg1": "/assets/img/bg/1.jpg",
+    "casestudyBg2": "/assets/img/bg/2.jpg",
+    "casestudyBg3": "/assets/img/bg/3.jpg"
+  },
+  "icons": {
+    "research": "/assets/img/icon/research.png",
+    "brand": "/assets/img/icon/brand.png",
+    "web": "/assets/img/icon/web.png",
+    "strategy": "/assets/img/icon/strategy.png",
+    "design": "/assets/img/icon/design.png",
+    "photo": "/assets/img/icon/photo.png",
+    "counter1": "/assets/img/icon/counter-1.png",
+    "counter2": "/assets/img/icon/counter-2.png",
+    "counter3": "/assets/img/icon/counter-3.png",
+    "counter4": "/assets/img/icon/counter-4.png",
+    "cart": "/assets/img/icon/cart.png",
+    "envelope": "/assets/img/icon/envelope.png",
+    "marketing1": "/assets/img/icon/marketing-1.png",
+    "sales": "/assets/img/icon/sales.png",
+    "search": "/assets/img/icon/search.png"
+  },
+  "images": {
+    "homeOffice": "/assets/img/home-office.png",
+    "teamImage": "/assets/img/team-image.jpg",
+    "marketing": "/assets/img/marketing.png",
+    "error": "/assets/img/error.png"
+  },
+  "portfolio": {
+    "portfolio1": "/assets/img/portfolio/1.jpg",
+    "portfolio2": "/assets/img/portfolio/2.jpg",
+    "portfolio3": "/assets/img/portfolio/3.jpg",
+    "portfolio4": "/assets/img/portfolio/4.jpg",
+    "portfolio5": "/assets/img/portfolio/5.jpg"
+  },
+  "blog": {
+    "blog1": "/assets/img/blog/1.jpg",
+    "blog2": "/assets/img/blog/2.jpg",
+    "blog3": "/assets/img/blog/3.jpg",
+    "blog4": "/assets/img/blog/4.jpg",
+    "blog5": "/assets/img/blog/5.jpg",
+    "blog6": "/assets/img/blog/6.jpg",
+    "author": "/assets/img/blog/author.jpg",
+    "banner3": "/assets/img/blog/banner_3.jpg",
+    "comment1": "/assets/img/blog/c1.jpg",
+    "comment2": "/assets/img/blog/c2.jpg"
+  },
+  "team": {
+    "team1": "/assets/img/team/1.jpg",
+    "team2": "/assets/img/team/2.jpg",
+    "team3": "/assets/img/team/3.jpg",
+    "team4": "/assets/img/team/4.jpg",
+    "team5": "/assets/img/team/5.jpg",
+    "team6": "/assets/img/team/6.jpg",
+    "team7": "/assets/img/team/7.jpg",
+    "team8": "/assets/img/team/8.jpg"
+  },
+  "testimonial": {
+    "testimonial1": "/assets/img/testimonial/1.jpg",
+    "testimonial2": "/assets/img/testimonial/2.jpg",
+    "testimonial3": "/assets/img/testimonial/3.jpg",
+    "testimonial4": "/assets/img/testimonial/4.jpg"
+  },
+  "partner": {
+    "partner1": "/assets/img/partner/1.png",
+    "partner2": "/assets/img/partner/2.png",
+    "partner3": "/assets/img/partner/3.png",
+    "partner4": "/assets/img/partner/4.png",
+    "partner5": "/assets/img/partner/5.png",
+    "partner6": "/assets/img/partner/6.png"
+  },
+  "externalLinks": {
+    "youtubeVideo": "https://www.youtube.com/watch?v=alswD2tCc_Q",
+    "googleMap": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.957183635167!2d-74.00402768559431!3d40.71895904512855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598a1316e7a7%3A0x47bb20eb6074b3f0!2sNew%20Work%20City%20-%20(CLOSED)!5e0!3m2!1sbn!2sbd!4v1600305497356!5m2!1sbn!2sbd"
+  }
+}
